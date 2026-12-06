@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "beat_url": "https://github.com/Kanaiya-rgb/Dhvani-Releases/releases/download/automix-models-v1/beat_this_int8.onnx",
+  "vocal_url": "https://github.com/Kanaiya-rgb/Dhvani-Releases/releases/download/automix-models-v1/vocals_umxhq_int8.onnx"
+}
